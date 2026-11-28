@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IELTS Writing Room · Làm đề</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: exam-hall split screen — fixed top bar, question paper left, answer sheet right, draggable divider */
+:root{
+  --bg:#eef1f4; --paper:#ffffff; --ink:#18212b; --muted:#5b6876; --line:#d5dce3;
+  --bar:#1d2b38; --bar-fg:#f2f5f8; --accent:#0f7c74; --accent-soft:#d7efec;
+  --warn:#b26a00; --danger:#c0392b; --mark:#ffe58a; --mark-fg:#18212b;
+  --f-ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-paper:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-num:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#11171d; --paper:#1a222b; --ink:#e6ebf0; --muted:#9aa7b4; --line:#2e3a46;
+  --bar:#0b1015; --bar-fg:#e6ebf0; --accent:#3cbcb0; --accent-soft:#163a37;
+  --warn:#f0a43a; --danger:#ff6b5e; --mark:#8a6d12; --mark-fg:#fff8dc; color-scheme:dark}}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.5}
+button{font:inherit;cursor:pointer}
+a{color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:.5rem .9rem;border-radius:6px;font-weight:600;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.danger{background:var(--danger);border-color:var(--danger);color:#fff}
+
+#start,#result,#loading{padding-block:2rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#start{min-height:100%;display:grid;place-items:center}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;max-width:560px;width:100%;padding:1.75rem;display:grid;gap:1.1rem}
+.eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.card h1{margin:0;font-family:var(--f-paper);font-weight:600;font-size:1.6rem;line-height:1.25;text-wrap:balance}
+.card p{margin:0;color:var(--muted)}
+.preview{font-family:var(--f-paper);color:var(--ink)!important;border-left:3px solid var(--accent);padding-left:.8rem}
+.field{display:grid;gap:.3rem}
+.field label{font-weight:600;font-size:.9rem}
+.field input,.field select{font:inherit;padding:.6rem .7rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.err{color:var(--danger);font-size:.88rem;min-height:1.2em}
+.resume{font-size:.88rem;background:var(--accent-soft);border-radius:6px;padding:.6rem .75rem}
+.back{font-size:.88rem}
+
+#exam{height:100%;display:flex;flex-direction:column}
+.topbar{background:var(--bar);color:var(--bar-fg);display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  padding-block:.55rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.who{display:grid;line-height:1.25;min-width:0}
+.who b{font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who span{font-size:.78rem;opacity:.75}
+.spacer{flex:1}
+.time{font-family:var(--f-num);font-weight:700;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.time.warn{color:#ffc46b}.time.danger{color:#ff8a80;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.time.danger{animation:none}}
+.timeleft{font-size:.72rem;opacity:.7;display:block;text-transform:uppercase;letter-spacing:.08em}
+.topbar .btn{padding:.4rem .8rem;font-size:.88rem}
+.progress{height:3px;background:var(--line)}
+.progress i{display:block;height:100%;background:var(--accent);width:100%;transition:width 1s linear}
+
+.split{flex:1;min-height:0;display:grid;grid-template-columns:var(--left,48%) 8px 1fr}
+.pane{min-width:0;min-height:0;overflow:auto}
+.paper{background:var(--paper);padding:1.5rem max(16px,1.75rem)}
+.divider{background:var(--line);cursor:col-resize;position:relative}
+.divider::after{content:"";position:absolute;top:50%;left:2px;width:4px;height:40px;margin-top:-20px;border-left:1px solid var(--muted);border-right:1px solid var(--muted);opacity:.6}
+.divider:hover,.divider.drag{background:var(--accent)}
+.answer{display:flex;flex-direction:column;background:var(--bg);padding:1rem max(16px,1.25rem)}
+
+.taskhead{display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap}
+.taskhead h2{margin:0;font-size:1.05rem;letter-spacing:.1em;text-transform:uppercase}
+.taskhead span{color:var(--muted);font-size:.88rem;font-style:italic}
+.tip{font-size:.82rem;color:var(--muted);margin:.2rem 0 1rem}
+.prompt{font-family:var(--f-paper);font-size:1.08rem;line-height:1.6;border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;max-width:72ch}
+.prompt p{margin:0 0 .7rem}.prompt p:last-child{margin:0}
+.prompt .q{font-weight:600}
+mark.hl{background:var(--mark);color:var(--mark-fg);border-radius:2px;cursor:pointer;padding:0 1px}
+figure{margin:1rem 0 0;max-width:72ch}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in}
+figcaption{font-size:.8rem;color:var(--muted);margin-top:.3rem}
+details{margin-top:1rem;border:1px solid var(--line);border-radius:6px;max-width:72ch}
+summary{padding:.6rem .9rem;font-weight:600;cursor:pointer}
+details .inner{padding:0 1rem .9rem;font-size:.92rem;display:grid;gap:.6rem}
+.ol h4{margin:.2rem 0 0;font-size:.92rem}
+.ol h4 span{font-weight:400;color:var(--muted)}
+.ol ul,.vitems{margin:.2rem 0;padding-left:1.2rem}
+.ol li,.vitems li{margin:.15rem 0}
+.vtitle{font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:.4rem}
+.tablewrap{overflow-x:auto}
+table.voc{border-collapse:collapse;width:100%;font-size:.88rem}
+table.voc td{border:1px solid var(--line);padding:.35rem .5rem;vertical-align:top}
+table.voc td div+div{margin-top:.15rem}
+
+.ansbar{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.5rem;flex-wrap:wrap}
+.ansbar h3{margin:0;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.count{font-family:var(--f-num);font-size:.9rem;font-variant-numeric:tabular-nums}
+.count b.ok{color:var(--accent)}.count b.low{color:var(--warn)}
+textarea.sheet{flex:1;min-height:320px;width:100%;resize:none;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);
+  font-family:var(--f-paper);font-size:1.05rem;line-height:1.75;padding:1rem 1.1rem}
+.saved{font-size:.75rem;color:var(--muted);margin-top:.35rem}
+.hlbtn{position:fixed;z-index:20;background:var(--bar);color:var(--bar-fg);border:0;border-radius:6px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.modal{position:fixed;inset:0;background:rgba(10,16,22,.6);display:grid;place-items:center;z-index:30;padding:16px}
+.modal .card{max-width:440px}
+.modal .acts{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.zoom{position:fixed;inset:0;background:rgba(10,16,22,.85);z-index:40;display:grid;place-items:center;padding:16px;cursor:zoom-out}
+.zoom img{max-width:100%;max-height:100%;background:#fff;border-radius:6px}
+
+.res{max-width:820px;margin:0 auto;display:grid;gap:1.2rem}
+.res h1{font-family:var(--f-paper);font-weight:600;margin:0;font-size:1.8rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem}
+.stat span{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.stat b{font-family:var(--f-num);font-size:1.3rem}
+.essay{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.4rem}
+.essay h2{margin:0 0 .2rem;font-size:1rem;letter-spacing:.08em;text-transform:uppercase}
+.essay .q{color:var(--muted);font-size:.9rem;margin:0 0 .8rem}
+.essay pre{white-space:pre-wrap;font-family:var(--f-paper);font-size:1.02rem;line-height:1.7;margin:0}
+.res .acts{display:flex;gap:.6rem;flex-wrap:wrap}
+.toast{font-size:.88rem;color:var(--accent);min-height:1.2em}
+.docbox{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;display:grid;gap:.6rem}
+.docbox.err{border-left-color:var(--warn)}
+.docbox h2{margin:0;font-size:1rem}
+.docbox p{margin:0;color:var(--muted);font-size:.92rem}
+.doclink{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.doclink input{flex:1;min-width:0;font:inherit;font-family:var(--f-num);font-size:.85rem;padding:.5rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px;margin-right:.4rem}
+@keyframes sp{to{transform:rotate(1turn)}}
+
+@media (max-width:760px){
+  .split{grid-template-columns:1fr}
+  #exam{height:auto;min-height:100%}
+  .divider{display:none}
+  .pane{overflow:visible}
+  textarea.sheet{min-height:55vh}
+  .row2{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<section id="loading"><p>Đang tải đề…</p></section>
+
+<section id="start" hidden>
+  <form class="card" id="startForm" novalidate>
+    <a class="back" href="./">← Danh sách đề</a>
+    <div class="eyebrow" id="sEyebrow">IELTS Academic · Writing</div>
+    <h1 id="sTitle">—</h1>
+    <p class="preview" id="sPreview"></p>
+    <div class="field"><label for="fName">Họ và tên</label><input id="fName" autocomplete="name" placeholder="VD: Nguyễn Minh Anh"></div>
+    <div class="row2">
+      <div class="field"><label for="fCode">Mã lớp / SĐT</label><input id="fCode" placeholder="VD: TK-Sáng"></div>
+      <div class="field"><label for="fTime">Thời gian</label><select id="fTime"></select></div>
+    </div>
+    <div class="resume" id="resume" hidden></div>
+    <div class="err" id="startErr"></div>
+    <button class="btn primary" type="submit">Bắt đầu làm bài →</button>
+  </form>
+</section>
+
+<section id="exam" hidden>
+  <header class="topbar">
+    <div class="who"><b id="whoName">—</b><span id="whoCode">—</span></div>
+    <div class="spacer"></div>
+    <div><span class="timeleft">Còn lại</span><span class="time" id="time">00:00</span></div>
+    <button class="btn primary" id="submitBtn" type="button">Nộp bài</button>
+  </header>
+  <div class="progress"><i id="prog"></i></div>
+  <div class="split" id="split">
+    <div class="pane paper" id="paper"></div>
+    <div class="divider" id="divider" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Kéo để đổi độ rộng"></div>
+    <div class="pane answer">
+      <div class="ansbar"><h3>Bài làm</h3><div class="count"><b id="cnt">0</b> từ / tối thiểu <span id="min">150</span></div></div>
+      <textarea class="sheet" id="sheet" spellcheck="false" placeholder="Viết bài làm của bạn ở đây…"></textarea>
+      <div class="saved" id="saved">Bài viết tự lưu trên trình duyệt này.</div>
+    </div>
+  </div>
+</section>
+
+<section id="result" hidden>
+  <div class="res">
+    <a class="back" href="./">← Danh sách đề</a>
+    <div class="eyebrow">Đã nộp bài</div>
+    <h1 id="resTitle">Bài làm</h1>
+    <div class="docbox" id="docBox" aria-live="polite"></div>
+    <div class="stats" id="stats"></div>
+    <div class="essay"><h2 id="rTask">Task</h2><p class="q" id="rq"></p><pre id="ra"></pre></div>
+    <div class="acts">
+      <button class="btn primary" id="copyAll" type="button">Copy toàn bộ bài làm</button>
+      <button class="btn" id="again" type="button">Làm lại đề này</button>
+    </div>
+    <div class="toast" id="toast"></div>
+    <textarea id="copyFallback" hidden readonly style="width:100%;min-height:200px"></textarea>
+  </div>
+</section>
+
+<button class="hlbtn" id="hlBtn" type="button" hidden>Tô sáng</button>
+<div class="modal" id="confirm" hidden>
+  <div class="card">
+    <h1 style="font-size:1.3rem">Nộp bài ngay?</h1>
+    <p id="confirmMsg"></p>
+    <div class="acts"><button class="btn" id="cNo" type="button">Viết tiếp</button><button class="btn danger" id="cYes" type="button">Nộp bài</button></div>
+  </div>
+</div>
+<div class="zoom" id="zoom" hidden><img id="zoomImg" alt=""></div>
+
+<script>
+/* Link Web app Apps Script (…/exec) để tạo Google Doc khi nộp bài. Để trống = chỉ copy bài. */
+const SUBMIT_URL = "";
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const words = t => { t=t.trim(); return t ? t.split(/\s+/).length : 0 };
+const fmt = s => { s=Math.max(0,Math.round(s)); return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0") };
+const ID = (new URLSearchParams(location.search).get("id") || location.hash.slice(1) || "").replace(/[^a-z0-9-]/g,"");
+const KEY = "ielts-de-" + ID;
+const store = {
+  get(){ try{ return JSON.parse(localStorage.getItem(KEY)) }catch(e){ return null } },
+  set(v){ try{ localStorage.setItem(KEY, JSON.stringify(v)); return true }catch(e){ return false } },
+  clear(){ try{ localStorage.removeItem(KEY) }catch(e){} }
+};
+let D=null, S=null, timer=null;
+
+fetch("data/de.json").then(r=>r.json()).then(all=>{
+  D=all[ID];
+  if(!D){ $("loading").innerHTML='<p>Không tìm thấy đề này. <a href="./">Về danh sách đề</a></p>'; return; }
+  init();
+}).catch(()=>{ $("loading").innerHTML='<p>Không tải được đề. Kiểm tra kết nối rồi tải lại trang.</p>'; });
+
+function init(){
+  document.title = D.title + " · IELTS Writing Room";
+  $("loading").hidden=true; $("start").hidden=false;
+  $("sEyebrow").textContent = "IELTS Academic · Writing Task " + D.task;
+  $("sTitle").textContent = D.title;
+  $("sPreview").textContent = D.prompt[0];
+  const opts = D.task===1 ? [[20,"20 phút (thi thật)"],[30,"30 phút (luyện tập)"],[0,"Không giới hạn"]] : [[40,"40 phút (thi thật)"],[50,"50 phút (luyện tập)"],[0,"Không giới hạn"]];
+  $("fTime").innerHTML = opts.map(([v,t])=>`<option value="${v}">${t}</option>`).join("");
+  $("paper").innerHTML = renderPaper();
+  const old=store.get();
+  if(old && old.done){ S=old; showResult(); if(!renderDoc()) makeDoc(true); return; }
+  if(old && !old.done && (!old.endAt || old.endAt>Date.now())){
+    const r=$("resume"); r.hidden=false;
+    r.innerHTML=`Bạn có bài đang làm dở của <b>${esc(old.name)}</b>${old.endAt?` (còn ${fmt((old.endAt-Date.now())/1000)})`:""}. <button class="btn" type="button" id="resumeBtn" style="margin-left:.4rem;padding:.25rem .6rem">Làm tiếp</button>`;
+    $("resumeBtn").onclick=()=>begin(old);
+  }
+}
+
+function renderPaper(){
+  let h=`<div class="taskhead"><h2>Writing Task ${D.task}</h2><span>You should spend about ${D.minutes} minutes on this task.</span></div>
+  <p class="tip">Mẹo: bôi đen chữ trong đề rồi bấm <b>Tô sáng</b> để đánh dấu từ khoá. Bấm vào chỗ đã tô để bỏ.${D.images.length?" Bấm vào hình để phóng to.":""}</p>
+  <div class="prompt">${D.prompt.map((p,i)=>`<p class="${i===0?"":"q"}">${esc(p)}</p>`).join("")}<p class="q">Write at least ${D.min} words.</p></div>`;
+  D.images.forEach((src,i)=>{ h+=`<figure><img src="${esc(src)}" alt="Hình đề bài ${i+1}" loading="lazy"></figure>`; });
+  if(D.outline.length){
+    h+=`<details><summary>Gợi ý dàn ý</summary><div class="inner ol">`+D.outline.map(o=>`<div><h4>${esc(o.head)}${o.desc?` <span>— ${esc(o.desc)}</span>`:""}</h4>${o.items.length?`<ul>${o.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`:""}</div>`).join("")+`</div></details>`;
+  }
+  if(D.vocab.length || D.vocabImages.length){
+    h+=`<details><summary>Từ vựng gợi ý</summary><div class="inner">`;
+    D.vocab.forEach(v=>{
+      h+=`<div class="vtitle">${esc(v.title)}</div>`;
+      if(v.rows.length) h+=`<div class="tablewrap"><table class="voc">${v.rows.map(r=>`<tr>${r.map(c=>`<td>${c.map(l=>`<div>${esc(l)}</div>`).join("")}</td>`).join("")}</tr>`).join("")}</table></div>`;
+      if(v.items.length) h+=`<ul class="vitems">${v.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`;
+    });
+    D.vocabImages.forEach(src=>{ h+=`<figure><img src="${esc(src)}" alt="Từ vựng" loading="lazy"></figure>`; });
+    h+=`</div></details>`;
+  }
+  return h;
+}
+
+/* ---------- exam ---------- */
+function begin(state){
+  S=state;
+  $("whoName").textContent=S.name;
+  $("whoCode").textContent=S.code+" · "+D.title;
+  $("min").textContent=D.min;
+  $("start").hidden=true; $("result").hidden=true; $("exam").hidden=false;
+  $("sheet").value=S.ans||""; updateCount();
+  if(S.endAt){ tick(); timer=setInterval(tick,1000); }
+  else { $("time").textContent="∞"; $("prog").style.width="100%"; }
+  $("sheet").focus();
+}
+$("startForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=$("fName").value.trim(), code=$("fCode").value.trim();
+  if(!name||!code){ $("startErr").textContent="Vui lòng nhập họ tên và mã lớp / SĐT."; return; }
+  const mins=+$("fTime").value, now=Date.now();
+  begin({name,code,mins,startAt:now,endAt:mins?now+mins*60000:0,ans:"",done:false});
+  store.set(S);
+});
+function tick(){
+  const left=(S.endAt-Date.now())/1000, el=$("time");
+  el.textContent=fmt(left);
+  el.className="time"+(left<=180?" danger":left<=300?" warn":"");
+  $("prog").style.width=Math.max(0,left/(S.mins*60)*100)+"%";
+  if(left<=0){ clearInterval(timer); timer=null; finish(true); }
+}
+function updateCount(){
+  const n=words($("sheet").value), b=$("cnt");
+  b.textContent=n; b.className=n>=D.min?"ok":"low";
+}
+let saveT=null;
+$("sheet").addEventListener("input",()=>{
+  updateCount(); S.ans=$("sheet").value;
+  clearTimeout(saveT);
+  saveT=setTimeout(()=>{ const ok=store.set(S);
+    $("saved").textContent= ok? "Đã tự lưu lúc "+new Date().toLocaleTimeString("vi-VN") : "Trình duyệt không cho lưu tạm, đừng tải lại trang."; },600);
+});
+$("submitBtn").addEventListener("click",()=>{
+  S.ans=$("sheet").value;
+  $("confirmMsg").innerHTML=`Bài viết có <b>${words(S.ans)}</b> từ${S.endAt?`, còn ${fmt((S.endAt-Date.now())/1000)}`:""}.<br>Sau khi nộp bạn không sửa được bài nữa.`;
+  $("confirm").hidden=false; $("cNo").focus();
+});
+$("cNo").onclick=()=>{ $("confirm").hidden=true; $("sheet").focus(); };
+$("cYes").onclick=()=>{ $("confirm").hidden=true; finish(false); };
+function finish(auto){
+  S.ans=$("sheet").value;
+  if(timer){ clearInterval(timer); timer=null; }
+  S.done=true; S.auto=auto; S.finishedAt=S.endAt?Math.min(Date.now(),S.endAt):Date.now();
+  store.set(S); showResult(); makeDoc(false);
+}
+function showResult(){
+  $("exam").hidden=true; $("start").hidden=true; $("loading").hidden=true; $("result").hidden=false;
+  $("resTitle").textContent=S.name+" · "+S.code;
+  const st=[["Đề",D.title.replace(/^Task \d · /,"")],["Thời gian làm",fmt((S.finishedAt-S.startAt)/1000)],["Số từ",words(S.ans||"")+" / "+D.min],["Cách nộp",S.auto?"Hết giờ":"Tự nộp"]];
+  $("stats").innerHTML=st.map(([a,b])=>`<div class="stat"><span>${a}</span><b>${esc(b)}</b></div>`).join("");
+  $("rTask").textContent="Writing Task "+D.task; $("rq").textContent=D.prompt.join(" ");
+  $("ra").textContent=S.ans||"(chưa viết)";
+}
+function plain(){
+  return `IELTS WRITING — ${D.title}\nHọ tên: ${S.name}\nMã lớp/SĐT: ${S.code}\nThời gian làm: ${fmt((S.finishedAt-S.startAt)/1000)}${S.mins?" / "+S.mins+" phút":""}\nSố từ: ${words(S.ans||"")}\n\nĐỀ BÀI:\n${D.prompt.join("\n")}\n\nBÀI LÀM:\n${S.ans||""}\n`;
+}
+$("copyAll").addEventListener("click",()=>{
+  const txt=plain();
+  const fb=()=>{ const t=$("copyFallback"); t.hidden=false; t.value=txt; t.focus(); t.select(); $("toast").textContent="Bài đã được bôi đen bên dưới, nhấn Ctrl+C để copy."; };
+  try{ navigator.clipboard.writeText(txt).then(()=>$("toast").textContent="Đã copy. Dán vào Google Docs hoặc Zalo để gửi giáo viên.").catch(fb) }catch(e){ fb() }
+});
+$("again").addEventListener("click",()=>{ store.clear(); location.reload(); });
+
+/* ---------- Google Doc ---------- */
+function canGas(){ return !!(window.google&&google.script&&google.script.run); }
+function sendDoc(data){
+  if(canGas()) return new Promise((res,rej)=>google.script.run.withSuccessHandler(res).withFailureHandler(rej).createDoc(data));
+  if(SUBMIT_URL) return fetch(SUBMIT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(data)})
+    .then(r=>r.json()).then(j=>{ if(!j.ok) throw new Error(j.error||"Máy chủ từ chối"); return j; });
+  return Promise.reject(new Error("noconfig"));
+}
+function docBox(html,cls){ const b=$("docBox"); b.className="docbox"+(cls?" "+cls:""); b.innerHTML=html; }
+function renderDoc(){
+  if(!(S.docUrl && /^https:\/\//.test(S.docUrl))) return false;
+  docBox(`<h2>Đã tạo Google Doc bài làm</h2><p>Copy link dưới đây và gửi cho giáo viên để được chấm chữa.</p>
+    <div class="doclink"><input id="docUrl" readonly><button class="btn primary" id="copyLink" type="button">Copy link</button><a class="btn" id="openDoc" target="_blank" rel="noopener">Mở Doc ↗</a></div><div class="toast" id="linkToast"></div>`);
+  $("docUrl").value=S.docUrl; $("openDoc").href=S.docUrl;
+  $("copyLink").onclick=()=>{ const i=$("docUrl"); const fb=()=>{ i.focus(); i.select(); $("linkToast").textContent="Link đã được bôi đen, nhấn Ctrl+C."; };
+    try{ navigator.clipboard.writeText(S.docUrl).then(()=>$("linkToast").textContent="Đã copy link.").catch(fb) }catch(e){ fb() } };
+  return true;
+}
+function makeDoc(idle){
+  if(renderDoc()) return;
+  if(!canGas() && !SUBMIT_URL){
+    docBox(`<h2>Gửi bài cho giáo viên</h2><p>Bấm <b>Copy toàn bộ bài làm</b> bên dưới rồi dán vào Google Docs hoặc tin nhắn để gửi giáo viên.</p>`,"err"); return;
+  }
+  if(idle){ docBox(`<h2>Chưa có link Google Doc</h2><div class="doclink"><button class="btn primary" id="retryDoc" type="button">Tạo Google Doc</button></div>`,"err"); $("retryDoc").onclick=()=>makeDoc(false); return; }
+  docBox(`<h2><span class="spin"></span>Đang tạo Google Doc…</h2><p>Mất khoảng 5–10 giây, đừng đóng trang.</p>`);
+  sendDoc({title:D.title,name:S.name,code:S.code,mins:S.mins||"—",used:fmt((S.finishedAt-S.startAt)/1000),auto:!!S.auto,
+    tasks:[{label:"Task "+D.task,prompt:D.prompt.join("\n"),answer:S.ans||"",words:words(S.ans||""),min:D.min}]})
+  .then(r=>{ S.docUrl=r.url; store.set(S); renderDoc(); })
+  .catch(err=>{ docBox(`<h2>Chưa tạo được Google Doc</h2><p id="docErr"></p><div class="doclink"><button class="btn primary" id="retryDoc" type="button">Thử lại</button></div>`,"err");
+    $("docErr").textContent=(err&&err.message)||"Lỗi kết nối."; $("retryDoc").onclick=()=>makeDoc(false); });
+}
+
+/* ---------- highlighter, zoom, divider ---------- */
+const hlBtn=$("hlBtn"); let hlRange=null;
+document.addEventListener("selectionchange",()=>{
+  const sel=getSelection();
+  if(!sel.rangeCount||sel.isCollapsed){ hlBtn.hidden=true; return; }
+  const r=sel.getRangeAt(0), box=r.commonAncestorContainer;
+  if(!(box.nodeType===1?box:box.parentElement).closest(".prompt")){ hlBtn.hidden=true; return; }
+  hlRange=r.cloneRange(); const rc=r.getBoundingClientRect();
+  hlBtn.style.left=Math.max(8,Math.min(innerWidth-90,rc.left+rc.width/2-36))+"px";
+  hlBtn.style.top=Math.max(8,rc.top-40)+"px"; hlBtn.hidden=false;
+});
+hlBtn.addEventListener("mousedown",e=>e.preventDefault());
+hlBtn.addEventListener("click",()=>{
+  const root=hlRange.commonAncestorContainer.nodeType===1?hlRange.commonAncestorContainer:hlRange.commonAncestorContainer.parentElement;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>hlRange.intersectsNode(n)&&n.textContent.trim()?1:2});
+  const nodes=[]; while(w.nextNode()) nodes.push(w.currentNode);
+  nodes.forEach(n=>{ let s=0,e=n.length; if(n===hlRange.startContainer) s=hlRange.startOffset; if(n===hlRange.endContainer) e=hlRange.endOffset; if(e<=s) return;
+    const r=document.createRange(); r.setStart(n,s); r.setEnd(n,e); const m=document.createElement("mark"); m.className="hl"; try{ r.surroundContents(m) }catch(x){} });
+  getSelection().removeAllRanges(); hlBtn.hidden=true;
+});
+$("paper").addEventListener("click",e=>{
+  const m=e.target.closest("mark.hl"); if(m){ const p=m.parentNode; m.replaceWith(...m.childNodes); p.normalize(); return; }
+  const img=e.target.closest("figure img"); if(img){ $("zoomImg").src=img.src; $("zoom").hidden=false; }
+});
+$("zoom").addEventListener("click",()=>$("zoom").hidden=true);
+(function(){
+  const d=$("divider"), sp=$("split"); let drag=false;
+  const set=p=>sp.style.setProperty("--left",Math.min(72,Math.max(25,p))+"%");
+  d.addEventListener("pointerdown",e=>{drag=true;d.classList.add("drag");d.setPointerCapture(e.pointerId)});
+  d.addEventListener("pointermove",e=>{ if(drag){ const r=sp.getBoundingClientRect(); set((e.clientX-r.left)/r.width*100); } });
+  d.addEventListener("pointerup",()=>{drag=false;d.classList.remove("drag")});
+  d.addEventListener("keydown",e=>{ const c=parseFloat(sp.style.getPropertyValue("--left"))||48; if(e.key==="ArrowLeft") set(c-3); if(e.key==="ArrowRight") set(c+3); });
+})();
+addEventListener("beforeunload",()=>{ if(S&&!S.done){ S.ans=$("sheet").value; store.set(S); } });
+</script>
+</body>
+</html>

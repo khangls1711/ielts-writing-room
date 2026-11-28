@@ -1,0 +1,3903 @@
+{
+ "t1-1-lop": {
+  "id": "t1-1-lop",
+  "task": 1,
+  "n": 1,
+  "loai": "lop",
+  "type": "Line chart",
+  "title": "Task 1 · Đề 1 (Line chart) · Trên lớp",
+  "prompt": [
+   "The graph below shows UK acid rain emissions, measured in millions of tonnes, from four different sectors between 1990 and 2007.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-1-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "emission (n)"
+      ],
+      [
+       "release (v) = discharge (v)",
+       "the amount of = the quantity of",
+       "in the given order = in their respective order = respectively"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-1-nha": {
+  "id": "t1-1-nha",
+  "task": 1,
+  "n": 1,
+  "loai": "nha",
+  "type": "Line chart",
+  "title": "Task 1 · Đề 1 (Line chart) · Về nhà",
+  "prompt": [
+   "The graph below shows the average time spent by four car manufacturers to produce vehicles at their US factories.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-1-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "car (n) = automobile (n) = motor vehicle (n)"
+      ],
+      [
+       "the amount of time = the number of hours",
+       "the production time",
+       "company (n) = firm (n) = corporation (n)"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-2-lop": {
+  "id": "t1-2-lop",
+  "task": 1,
+  "n": 2,
+  "loai": "lop",
+  "type": "Mix chart",
+  "title": "Task 1 · Đề 2 (Mix chart) · Trên lớp",
+  "prompt": [
+   "The two graphs show the main sources of energy in the USA in 1980 and 1990.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-2-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "power source = source of energy",
+       "fuel source",
+       "energy production = energy generation"
+      ],
+      [
+       "to generate energy",
+       "to produce energy"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-2-nha": {
+  "id": "t1-2-nha",
+  "task": 1,
+  "n": 2,
+  "loai": "nha",
+  "type": "Mix chart",
+  "title": "Task 1 · Đề 2 (Mix chart) · Về nhà",
+  "prompt": [
+   "The bar chart below shows the estimated sales of jeans for two companies next year in Turkey. The pie chart shows the projected market share of the two companies in jeans at the end of next year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-2-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "emission (n)"
+      ],
+      [
+       "to be predicted to = to be forecast to = to be expected to = to be anticipated to = to be estimated to",
+       "market leader (n) người dẫn đầu thị trường"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-3-lop": {
+  "id": "t1-3-lop",
+  "task": 1,
+  "n": 3,
+  "loai": "lop",
+  "type": "Bar chart",
+  "title": "Task 1 · Đề 3 (Bar chart) · Trên lớp",
+  "prompt": [
+   "The chart below shows the percentage of films produced by five different countries in three years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-3-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "film (n) = movie (n)"
+      ],
+      [
+       "proportion = percentage"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-3-nha": {
+  "id": "t1-3-nha",
+  "task": 1,
+  "n": 3,
+  "loai": "nha",
+  "type": "Bar chart",
+  "title": "Task 1 · Đề 3 (Bar chart) · Về nhà",
+  "prompt": [
+   "The chart below shows the waste disposal in 1 European country in four years 2005, 2006, 2007, and 2008. Summarize the information by selecting and reporting the main features and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-3-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "the amount of waste disposed of = the quantity of waste gotten rid of",
+       "waste (n) = litter (n) = rubbish (n) = garbage (n)"
+      ],
+      [
+       "to incinerate (v) = to burn something completely",
+       "landfill (n) = the process of getting rid of large amounts of rubbish by burying it"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-4-lop": {
+  "id": "t1-4-lop",
+  "task": 1,
+  "n": 4,
+  "loai": "lop",
+  "type": "Mix chart",
+  "title": "Task 1 · Đề 4 (Mix chart) · Trên lớp",
+  "prompt": [
+   "The table below shows the information about the average annual expenditure of college students from three countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-4-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "expenditure on something = the budget for something = the expenses on something"
+      ],
+      [
+       "college students (n) = individuals pursuing higher educations",
+       "to spend on = to expend on = to allocate for = to pay for"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-4-nha": {
+  "id": "t1-4-nha",
+  "task": 1,
+  "n": 4,
+  "loai": "nha",
+  "type": "Mix chart",
+  "title": "Task 1 · Đề 4 (Mix chart) · Về nhà",
+  "prompt": [
+   "The table and chart below give information about the domestic water use and cost in 5 countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-4-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "emission (n)"
+      ],
+      [
+       "the cost of = the price of = the amount of money needed to buy, do, or make something",
+       "low-priced (a) = cheap"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-5-lop": {
+  "id": "t1-5-lop",
+  "task": 1,
+  "n": 5,
+  "loai": "lop",
+  "type": "Process",
+  "title": "Task 1 · Đề 5 (Process) · Trên lớp",
+  "prompt": [
+   "The diagram below shows the life cycle of a frog.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-5-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "mate (v) giao phối",
+       "frogspawn (n) trứng ếch",
+       "hatch (v) nở ra",
+       "tadpole (n) nòng nọc"
+      ],
+      [
+       "life cycle"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-5-nha": {
+  "id": "t1-5-nha",
+  "task": 1,
+  "n": 5,
+  "loai": "nha",
+  "type": "Process",
+  "title": "Task 1 · Đề 5 (Process) · Về nhà",
+  "prompt": [
+   "The diagram below shows the life cycle of a salmon, from eggs to adult fish.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-5-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [],
+  "vocabImages": [
+   "img/t1-5-nha-image2.png"
+  ],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-6-lop": {
+  "id": "t1-6-lop",
+  "task": 1,
+  "n": 6,
+  "loai": "lop",
+  "type": "Map",
+  "title": "Task 1 · Đề 6 (Map) · Trên lớp",
+  "prompt": [
+   "The maps below show the village of Stokeford in 1930 and in 2010.",
+   "Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-6-lop-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "dwellings (formal) = residences (formal) = houses (n)"
+      ],
+      [
+       "a residential area (n) = a region for residents to live in/ to dwell",
+       "to enlarge (v) to make something larger"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t1-6-nha": {
+  "id": "t1-6-nha",
+  "task": 1,
+  "n": 6,
+  "loai": "nha",
+  "type": "Map",
+  "title": "Task 1 · Đề 6 (Map) · Về nhà",
+  "prompt": [
+   "The two maps below show an island, before and after the construction of some tourist facilities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."
+  ],
+  "images": [
+   "img/t1-6-nha-image1.png"
+  ],
+  "outline": [],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [],
+      [
+       "build = construct = erect",
+       "place = site = region = area"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 150,
+  "minutes": 20
+ },
+ "t2-1-lop": {
+  "id": "t2-1-lop",
+  "task": 2,
+  "n": 1,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 1 · Trên lớp",
+  "prompt": [
+   "Online classes make conventional classrooms unnecessary. To what extent do you agree/ disagree?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao những khóa học online đang được chú trọng",
+    "items": [
+     "Những lớp học này hiệu quả về mặt chi phí",
+     "Lớp học trực tuyến giúp mọi người tham gia học tập mà không gặp trở ngại về mặt thời gian và địa lý"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao những lớp học truyền thống sẽ không biến mất",
+    "items": [
+     "Những lớp học trực tiếp giúp học sinh cải thiện các kỹ năng mềm quan trọng như giao tiếp hoặc làm việc nhóm",
+     "Một vài môn học như hóa học vật lý yêu cầu học sinh thực hành và thí nghiệm thực tế để học một cách hiệu quả"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "E-learning"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "advent of"
+      ],
+      [
+       "online courses"
+      ],
+      []
+     ],
+     [
+      [
+       "online classes"
+      ],
+      []
+     ],
+     [
+      [
+       "web-based"
+      ],
+      [
+       "- classes",
+       "- courses"
+      ],
+      []
+     ],
+     [
+      [
+       "internet-based"
+      ],
+      []
+     ],
+     [
+      [
+       "virtual"
+      ],
+      [
+       "environment"
+      ],
+      [
+       "/ˈvɝː.tʃu.əl/"
+      ]
+     ],
+     [
+      [
+       "learning"
+      ],
+      []
+     ],
+     [
+      [
+       "classes"
+      ],
+      []
+     ],
+     [
+      [
+       "in the comfort of one's own home"
+      ],
+      [],
+      [
+       "trong sự thoải mái của chính ngôi nhà của mình"
+      ]
+     ],
+     [
+      [
+       "overcome time constraints and geographical boundaries"
+      ],
+      [
+       "constraint /kənˈstreɪnt/",
+       "geographical /ˌdʒi.əˈɡræf.ɪ.kəl/"
+      ],
+      [
+       "giải quyết các vấn đề về thời gian và rào cản địa lý"
+      ]
+     ],
+     [
+      [
+       "traditional classroom model"
+      ],
+      [],
+      [
+       "lớp học truyền thống (paraphrase)"
+      ]
+     ],
+     [
+      [
+       "- physical"
+      ],
+      [
+       "classroom"
+      ]
+     ],
+     [
+      [
+       "- brick-and-mortar operation"
+      ]
+     ],
+     [
+      [
+       "- face-to-face"
+      ]
+     ],
+     [
+      [
+       "being taught face-to-face"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "physical interaction"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "discipline (formal)"
+      ],
+      [],
+      [
+       "môn học"
+      ]
+     ],
+     [
+      [
+       "elaborate lab set-up and equipment"
+      ],
+      [
+       "/iˈlæb.ɚ.ət/"
+      ],
+      [
+       "cơ sở vật chất và dụng cụ thí nghiệm phức tạp"
+      ]
+     ],
+     [
+      [
+       "classroom dynamic"
+      ],
+      [
+       "/daɪˈnæm.ɪk/"
+      ],
+      [
+       "sự tương tác trong lớp học"
+      ]
+     ],
+     [
+      [
+       "interactive activity"
+      ],
+      [
+       "/ˌɪn.t̬ɚˈræk.tɪv/"
+      ],
+      [
+       "hoạt động tương tác"
+      ]
+     ],
+     [
+      [
+       "live discussion"
+      ],
+      [],
+      [
+       "thảo luận trực tiếp"
+      ]
+     ],
+     [
+      [
+       "interpersonal skill"
+      ],
+      [
+       "/ˌɪn.t̬ɚˈpɝː.sən.əl/"
+      ],
+      [
+       "kind of social skills"
+      ]
+     ],
+     [
+      [
+       "two-way interaction"
+      ],
+      [],
+      [
+       "tương tác 2 chiều"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "to dispense with sth"
+      ],
+      [
+       "to remove sth"
+      ],
+      [
+       "They've had to dispense with a lot of luxuries since Mike lost his job."
+      ]
+     ],
+     [
+      [
+       "scarce"
+      ],
+      [
+       "small in amount, not easy to get"
+      ],
+      [
+       "Food and clean water were becoming scarce."
+      ]
+     ],
+     [
+      [
+       "cost-efficient"
+      ],
+      [],
+      [
+       "Hiệu quả về mặt chi phí"
+      ]
+     ],
+     [
+      [
+       "inextricable"
+      ],
+      [
+       "linked together and cannot be separated"
+      ],
+      [
+       "Humans and nature have an inextricable relationship, and the survival of one very much depends on the other."
+      ]
+     ],
+     [
+      [
+       "emulate"
+      ],
+      [
+       "to copy/ imitate someone else's achievement"
+      ],
+      [
+       "They hope to emulate the success of other software companies."
+      ]
+     ],
+     [
+      [
+       "expendable"
+      ],
+      [
+       "can be removed, not important"
+      ],
+      [
+       "He was considered expendable and dropped from the team."
+      ]
+     ],
+     [
+      [
+       "there is no denying sth that..."
+      ],
+      [
+       "something is undeniable"
+      ],
+      [
+       "There is no denying the benefits of virtual learning over the traditional classroom model"
+      ]
+     ],
+     [
+      [
+       "among others"
+      ],
+      [
+       "et cetera"
+      ],
+      [
+       "The new iPhone boasts superb camera capabilities, streamlined design, significantly lower charging time, among other upgrades."
+      ]
+     ],
+     [
+      [
+       "the world over"
+      ],
+      [
+       "all over the world"
+      ],
+      []
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-1-nha": {
+  "id": "t2-1-nha",
+  "task": 2,
+  "n": 1,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 1 · Về nhà",
+  "prompt": [
+   "Some people say that schools should concentrate on teaching students academic subjects that will be useful for their future careers. Other people say that subjects such as music and sports are also necessary. Discuss both views and give your own opinion.",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao những môn học như thể thao hay âm nhạc nên được xem trọng",
+    "items": [
+     "Vì chúng giúp cho những cá nhân có năng khiếu trong lĩnh vực thể thao hoặc nghệ thuật được phát hiện",
+     "Tham gia học những môn này giúp học sinh phát triển khả năng làm việc nhóm và tư duy sáng tạo"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao quan điểm mình support là đúng: Vì sao các môn học học thuật cũng đóng vai trò quan trọng",
+    "items": [
+     "Vì chúng giúp cho học sinh có nhiều cơ hội ứng tuyển vào các công việc lương cao",
+     "Vì chúng giúp đóng góp tạo ra lực lượng lao động chất lượng cao hơn"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "Schooling (n)"
+      ],
+      [],
+      [
+       "Giáo dục",
+       "ex: Formal schooling"
+      ]
+     ],
+     [
+      [
+       "elementary (a)"
+      ],
+      [
+       "school"
+      ],
+      [
+       "Trường tiểu hoc"
+      ]
+     ],
+     [
+      [
+       "primary (a)"
+      ]
+     ],
+     [
+      [
+       "grade (a)"
+      ]
+     ],
+     [
+      [
+       "secondary school (n)"
+      ],
+      [],
+      [
+       "Trường cơ sở và phổ thông"
+      ]
+     ],
+     [
+      [
+       "higher education institution (n)"
+      ],
+      [],
+      [
+       "tổ chức giáo dục cấp cao"
+      ]
+     ],
+     [
+      [
+       "educational institution (n)"
+      ],
+      [],
+      [
+       "schools in general"
+      ]
+     ],
+     [
+      [
+       "undergraduate (n)"
+      ],
+      [],
+      [
+       "sinh viên chưa tốt nghiệp"
+      ]
+     ],
+     [
+      [
+       "postgraduate (n)"
+      ],
+      [],
+      [
+       "học viên cao học"
+      ]
+     ],
+     [
+      [
+       "doctorate (n)"
+      ],
+      [],
+      [
+       "bằng tiến sĩ"
+      ]
+     ],
+     [
+      [
+       "discipline (n)"
+      ],
+      [
+       "/ˈdɪs.ə.plɪn/"
+      ],
+      [
+       "a particular area of study, esp. a subject studied at a college or university:"
+      ]
+     ],
+     [
+      [
+       "curriculum (n)"
+      ],
+      [
+       "/kəˈrɪk.jə.ləm/"
+      ],
+      [
+       "chương trình học"
+      ]
+     ],
+     [
+      [
+       "- core",
+       "- academic",
+       "- non-academic"
+      ],
+      [
+       "- subjects",
+       "- courses",
+       "- discipline"
+      ],
+      [
+       "môn học chính"
+      ]
+     ],
+     [
+      [
+       "athletic and artistic fields (n)"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "secure employment (n)"
+      ],
+      [],
+      [
+       "đảm bảo công ăn việc làm"
+      ]
+     ],
+     [
+      [
+       "technical expertise (n)"
+      ],
+      [],
+      [
+       "chuyên môn kỹ thuật"
+      ]
+     ],
+     [
+      [
+       "qualifications (n)"
+      ],
+      [],
+      [
+       "Bằng cấp"
+      ]
+     ],
+     [
+      [
+       "adaptability (n)"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "creativity (n)"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "collaborative skill (n)"
+      ],
+      [
+       "/kəˈlæb.ɚ.ə.t̬ɪv/"
+      ],
+      [
+       "teamwork skill"
+      ]
+     ],
+     [
+      [
+       "interpersonal skill (n)"
+      ],
+      [
+       "/ˌɪn.t̬ɚˈpɝː.sən.əl/"
+      ],
+      []
+     ],
+     [
+      [
+       "Cultivate a quality/skill (v)"
+      ],
+      [],
+      [
+       "Phát triển/ trau dồi một phẩm chất/ kỹ năng nào đó",
+       "Ex: to cultivate collaborative skills"
+      ]
+     ],
+     [
+      [
+       "be endowed with sth"
+      ],
+      [],
+      [
+       "được thiên phú với một tài năng/ phẩm chất nào đó"
+      ]
+     ],
+     [
+      [
+       "have an aptitude for sth (v)"
+      ],
+      [
+       "/ˈæp.tə.tuːd/"
+      ],
+      [
+       "có khả năng thiên phú nào đó"
+      ]
+     ],
+     [
+      [
+       "achieve sb's full potential (v)"
+      ],
+      [],
+      [
+       "phát triển hết tiềm năng"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "assert (v)"
+      ],
+      [
+       "to claim sth/ to say that sth is true"
+      ],
+      [
+       "It is important that teachers be able to assert control over the classroom"
+      ]
+     ],
+     [
+      [
+       "financially viable career (n)"
+      ],
+      [
+       "making a lot of money"
+      ],
+      [
+       "Many businesses ideas sound brilliant in theory but not very financially viable in practice"
+      ]
+     ],
+     [
+      [
+       "place more significant emphasis on sth (v)"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "give precedence to sth (v)"
+      ],
+      [
+       "to prioritize something"
+      ],
+      [
+       "The new president promises to give precedence to the working classes"
+      ]
+     ],
+     [
+      [
+       "-> to be given precedence"
+      ],
+      [
+       "to be prioritized"
+      ],
+      [
+       "The working classes take precedence w hen new laws have been introduced by governmental bodies."
+      ]
+     ],
+     [
+      [
+       "Overstate (v)"
+      ],
+      [
+       "to exaggerate"
+      ],
+      []
+     ],
+     [
+      [
+       "perennial (a)"
+      ],
+      [
+       "existing for a very long time"
+      ],
+      [
+       "Crime is a perennial problem that all societies have to address."
+      ]
+     ],
+     [
+      [
+       "foremost (a)"
+      ],
+      [
+       "most important or best; leading:"
+      ],
+      [
+       "This is one of the country's foremost arts centres."
+      ]
+     ],
+     [
+      [
+       "to this end"
+      ],
+      [
+       "in order to achieve this aim:"
+      ],
+      [
+       "He wanted science students to take an interest in the arts, and to this end he ran literature classes at his home on Sunday afternoons."
+      ]
+     ],
+     [
+      [
+       "the bulk of sth"
+      ],
+      [
+       "the majority of something"
+      ],
+      [
+       "The bulk of students in Vietnamese secondary schools attend cram classes."
+      ]
+     ],
+     [
+      [
+       "lean towards sth (v)"
+      ],
+      [
+       "to prefer sth"
+      ],
+      []
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-2-lop": {
+  "id": "t2-2-lop",
+  "task": 2,
+  "n": 2,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 2 · Trên lớp",
+  "prompt": [
+   "Scientists predict in the near future, cars will be driven by computers, not people. Why? Do you think it is a positive or negative development?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do cho sự phát triển này",
+    "items": [
+     "Một sự phát triển tất yếu của xã hội",
+     "Hiện nay, đã có công ty sản xuất ra xe gần như chạy tự động hoàn toàn (Tesla)"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao nó là một positive development",
+    "items": [
+     "Giảm thiểu tai nạn giao thông",
+     "boost economic growth"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocab",
+    "rows": [
+     [
+      [
+       "self-driving"
+      ],
+      [
+       "- car",
+       "- vehicle",
+       "- automobile"
+      ],
+      [
+       "Xe tự động"
+      ]
+     ],
+     [
+      [
+       "driverless"
+      ]
+     ],
+     [
+      [
+       "autonomous"
+      ]
+     ],
+     [
+      [
+       "autopilot feature"
+      ],
+      [
+       "/ˈɑː.t̬oʊˌpaɪ.lət/"
+      ],
+      [
+       "- Chức năng tự động"
+      ]
+     ],
+     [
+      [
+       "autonomous driving feature"
+      ],
+      [
+       "/ɑːˈtɑː.nə.məs/"
+      ],
+      [
+       "- Chức năng tự động"
+      ]
+     ],
+     [
+      [
+       "self-driving car industry"
+      ],
+      [],
+      [
+       "ngành công nghiệp ô tô tự lái"
+      ]
+     ],
+     [
+      [
+       "fast-paced technological innovation"
+      ],
+      [
+       "/ˌɪn.əˈveɪ.ʃən/"
+      ],
+      [
+       "Đổi mới nhanh chóng của công nghệ"
+      ]
+     ],
+     [
+      [
+       "momentous technological leaps"
+      ],
+      [
+       "/məˈmen.t̬əs/"
+      ],
+      [
+       "- những bước nhảy vọt về công nghệ",
+       "- momentous: very important because of effects on future events"
+      ]
+     ],
+     [
+      [
+       "technological"
+      ],
+      [
+       "advancement"
+      ],
+      [
+       "/ədˈvæns.mənt/"
+      ]
+     ],
+     [
+      [
+       "breakthrough"
+      ],
+      [
+       "/ˈbreɪk.θruː/"
+      ]
+     ],
+     [
+      [
+       "innovation"
+      ],
+      [
+       "/ˌɪn.əˈveɪ.ʃən/"
+      ]
+     ],
+     [
+      [
+       "development"
+      ],
+      [
+       "/dɪˈvel.əp.mənt/"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "emergence"
+      ],
+      [],
+      [
+       "the emergence of a new strain of the HIV virus"
+      ]
+     ],
+     [
+      [
+       "advent"
+      ],
+      [],
+      [
+       "Life was transformed by the advent of the steam engine."
+      ]
+     ],
+     [
+      [
+       "progression"
+      ],
+      [
+       "the act of changing to the next stage of development"
+      ],
+      [
+       "There were limited opportunities for career progression in my job."
+      ]
+     ],
+     [
+      [
+       "game changer"
+      ],
+      [
+       "something such as a product or event that affects a situation or area of business very much"
+      ],
+      [
+       "The hit show has been a game changer for the network."
+      ]
+     ],
+     [
+      [
+       "boost economic growth"
+      ],
+      [],
+      [
+       "Tourism plays an increasingly crucial role in boosting economic growth in Vietnam."
+      ]
+     ],
+     [
+      [
+       "driving force behind sth"
+      ],
+      [
+       "Động lực cho việc gì đó"
+      ],
+      [
+       "Generating profits is the driving force behind most businesses"
+      ]
+     ],
+     [
+      [
+       "popularize"
+      ],
+      [
+       "to make something become more popular"
+      ],
+      [
+       "It was Pavarotti in the 1980s who really popularized opera"
+      ]
+     ],
+     [
+      [
+       "optimize"
+      ],
+      [
+       "to make something as good as possible"
+      ],
+      [
+       "We need to optimize our use of the existing technology"
+      ]
+     ],
+     [
+      [
+       "operating costs"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "strides"
+      ],
+      [
+       "an important positive development:"
+      ],
+      [
+       "The fast-paced technological innovation in the modern world nowadays has already made impressive strides in creating driverless cars"
+      ]
+     ],
+     [
+      [
+       "to embolden"
+      ],
+      [
+       "to make someone brave or willing to take more risks:"
+      ],
+      [
+       "Emboldened by her earlier success, Lynn’s recent work has been even more imaginative."
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-2-nha": {
+  "id": "t2-2-nha",
+  "task": 2,
+  "n": 2,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 2 · Về nhà",
+  "prompt": [
+   "The range of technology available to people is increasing the gap between the rich and the poor. To what extent do you agree or disagree with this statement?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao quan điểm của đề bài là đúng",
+    "items": [
+     "Những tiến bộ về công nghệ đã làm một phần ít dân số trở nên giàu có",
+     "Chính phủ thường coi trọng về phát triển công nghệ"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao quan điểm của mình là đúng",
+    "items": [
+     "Sự phát triển công nghệ cũng mang đến nhiều cơ hội làm giàu cho cá nhân (Ex: Facebook)",
+     "Giúp những người không có bằng cấp cũng có thể có được việc làm"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "income"
+      ],
+      [
+       "disparity",
+       "/dɪˈsper.ə.t̬i/"
+      ],
+      [
+       "sự chênh lệch về thu nhập"
+      ],
+      [
+       "The growing disparity between rich and poor",
+       "/dɪˈsper.ə.t̬i/"
+      ]
+     ],
+     [
+      [
+       "gap"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "the wealth gap"
+      ],
+      [],
+      [],
+      []
+     ],
+     [
+      [
+       "bridge social inequality"
+      ],
+      [
+       "/ˌɪn.ɪˈkwɑː.lə.t̬i/"
+      ],
+      [
+       "thu hẹp sự bất bình đẳng giữa các tầng lớp xã hội"
+      ],
+      []
+     ],
+     [
+      [
+       "amass wealth"
+      ],
+      [
+       "/əˈmæs/"
+      ],
+      [
+       "tích được nhiều của cải, tài sản"
+      ],
+      []
+     ],
+     [
+      [
+       "social"
+      ],
+      [
+       "- elites"
+      ],
+      [
+       "những người khá giả và quyền lực của xã hội"
+      ],
+      [
+       "/iˈliːt/"
+      ]
+     ],
+     [
+      [
+       "- classes"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "the 1 percent"
+      ],
+      [],
+      [
+       "nhóm những người giàu nhất"
+      ],
+      []
+     ],
+     [
+      [
+       "lift people out of poverty"
+      ],
+      [],
+      [
+       "giúp người dân thoát khỏi đói nghèo"
+      ],
+      []
+     ],
+     [
+      [
+       "livelihood"
+      ],
+      [],
+      [
+       "thu nhập, nguồn sống, sinh kế"
+      ],
+      [
+       "to owe one's livelihood to sth: sống nhờ cái gì đó"
+      ]
+     ],
+     [
+      [
+       "poverty eradication"
+      ],
+      [
+       "/ɪˌræd.əˈkeɪ.ʃən/"
+      ],
+      [],
+      [
+       "These are profound testaments to how technology has played its role in poverty eradication."
+      ]
+     ],
+     [
+      [
+       "financially disadvantaged individuals"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "humble technology startups"
+      ],
+      [],
+      [],
+      []
+     ],
+     [
+      [
+       "the extensive accessibility of"
+      ],
+      [],
+      [],
+      []
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "radical"
+      ],
+      [
+       "to have an impact"
+      ],
+      [
+       "Jihadists' radical views are not to be take as a representation of the Muslim religion."
+      ]
+     ],
+     [
+      [
+       "initiate"
+      ],
+      [
+       "to cause something to begin:"
+      ],
+      [
+       "Hague initiated a series of reforms of the ConservativeRepublican Party."
+      ]
+     ],
+     [
+      [
+       "have sth at your disposal"
+      ],
+      [
+       "to have something available to use"
+      ],
+      [
+       "Having sold the house she had a large sum of money at her disposal (= to spend as she wanted)."
+      ]
+     ],
+     [
+      [
+       "exponentially"
+      ],
+      [
+       "very rapidly"
+      ],
+      []
+     ],
+     [
+      [
+       "morph into sth"
+      ],
+      [
+       "to transform into something"
+      ],
+      []
+     ],
+     [
+      [
+       "grim"
+      ],
+      [
+       "depressing"
+      ],
+      []
+     ],
+     [
+      [
+       "scores of"
+      ],
+      [
+       "many"
+      ],
+      []
+     ],
+     [
+      [
+       "thrive"
+      ],
+      [
+       "to succed"
+      ],
+      [
+       "Many people seem to thrive on pressure and work most productively when their deadline nears."
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-3-lop": {
+  "id": "t2-3-lop",
+  "task": 2,
+  "n": 3,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 3 · Trên lớp",
+  "prompt": [
+   "Some people say that protecting the environment is the government's responsibility. Others believe that every individual should be responsible for it. Discuss both views and give your own opinion.",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao nhà nước nên bảo vệ môi trường",
+    "items": [
+     "Họ có quyền lực (có thể ban hành quy định hoặc pháp luật)",
+     "Họ có nguồn ngân sách khổng lồ (Đầu tư tiền cho phát triển năng lượng sạch)"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao người dân cũng nên cố gắng bảo vệ môi trường",
+    "items": [
+     "Hành động nhỏ của họ có tác động lớn đến môi trường",
+     "Nếu chỉ có chính phủ bảo vệ môi trường, số tiền chi ra cho việc này sẽ rất tốn kém, dẫn đến ảnh hưởng các khía cạnh khác của đời sống."
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "deterioration of the planet"
+      ],
+      [],
+      [
+       "sự xuống cấp của môi trường trái đất"
+      ]
+     ],
+     [
+      [
+       "global warming"
+      ],
+      [],
+      [
+       "Sự nóng lên toàn cầu"
+      ]
+     ],
+     [
+      [
+       "ozone depletion"
+      ],
+      [],
+      [
+       "thủng tầng ôzôn"
+      ]
+     ],
+     [
+      [
+       "water contamination"
+      ],
+      [],
+      [
+       "ô nhiễm nguồn nước"
+      ]
+     ],
+     [
+      [
+       "land/ soil degradation"
+      ],
+      [],
+      [
+       "suy thoái đất"
+      ]
+     ],
+     [
+      [
+       "desertification"
+      ],
+      [
+       "/dɪˌzɝː.t̬ə.fəˈkeɪ.ʃən/"
+      ],
+      [
+       "hoang mạc hóa"
+      ]
+     ],
+     [
+      [
+       "loss of biodiversity"
+      ],
+      [
+       "/ˌbaɪ.oʊ.dɪˈvɝː.sə.t̬i/"
+      ],
+      [
+       "mất đi đa dạng sinh học"
+      ]
+     ],
+     [
+      [
+       "alleviate environmental problems"
+      ],
+      [
+       "/əˈliː.vi.eɪt/"
+      ],
+      [
+       "làm dịu các vấn đề môi trường"
+      ]
+     ],
+     [
+      [
+       "environmental"
+      ],
+      [
+       "protection"
+      ],
+      [
+       "/prəˈtek.ʃən/"
+      ]
+     ],
+     [
+      [
+       "preservation"
+      ],
+      [
+       "/ˌprez.ɚˈveɪ.ʃən/"
+      ]
+     ],
+     [
+      [
+       "conservation"
+      ],
+      [
+       "/ˌkɑːn.sɚˈveɪ.ʃən/"
+      ]
+     ],
+     [
+      [
+       "reverse the damage done to the planet"
+      ],
+      [],
+      [
+       "đảo ngược thiệt hại gây ra cho hành tinh"
+      ]
+     ],
+     [
+      [
+       "recover the planet"
+      ],
+      [],
+      [
+       "phục hồi hành tinh"
+      ]
+     ],
+     [
+      [
+       "the state"
+      ],
+      [],
+      [
+       "chính phủ"
+      ]
+     ],
+     [
+      [
+       "state officials"
+      ],
+      [],
+      [
+       "quan chức chính phủ"
+      ]
+     ],
+     [
+      [
+       "government intervention"
+      ],
+      [
+       "/ˌɪn.t̬ɚˈven.ʃən/"
+      ],
+      [
+       "sự can thiệp của chính phủ"
+      ]
+     ],
+     [
+      [
+       "participation of government"
+      ],
+      [
+       "/pɑːrˌtɪs.əˈpeɪ.ʃən/"
+      ],
+      [
+       "sự tham gia của chính phủ"
+      ]
+     ],
+     [
+      [
+       "mobilize resource"
+      ],
+      [
+       "/ˈmoʊ.bə.laɪz/"
+      ],
+      [
+       "huy động nguồn lực"
+      ]
+     ],
+     [
+      [
+       "ordinary citizens"
+      ],
+      [
+       "/ˈɔːr.dən.er.i/"
+      ],
+      [
+       "dân thường"
+      ]
+     ],
+     [
+      [
+       "the people"
+      ],
+      [],
+      [
+       "the large number of ordinary men and women who do not have positions of power in society:"
+      ]
+     ],
+     [
+      [
+       "the masses"
+      ],
+      [],
+      [
+       "the ordinary people who form the largest group in a society:"
+      ]
+     ],
+     [
+      [
+       "electorate"
+      ],
+      [
+       "/iˈlek.tɚ.ət/"
+      ],
+      [
+       "cử tri"
+      ]
+     ],
+     [
+      [
+       "constituent"
+      ],
+      [
+       "/kənˈstɪtʃ.u.ənt/"
+      ]
+     ],
+     [
+      [
+       "taxpayer"
+      ],
+      [],
+      [
+       "Người đóng thuế"
+      ]
+     ],
+     [
+      [
+       "taxpayer's money"
+      ],
+      [],
+      [
+       "Tiền thuế"
+      ]
+     ],
+     [
+      [
+       "tax revenue"
+      ],
+      []
+     ],
+     [
+      [
+       "contribution of ordinary citizen"
+      ],
+      [],
+      [
+       "sự đóng của nhân dân"
+      ]
+     ],
+     [
+      [
+       "energy production and consumption"
+      ],
+      [],
+      [
+       "việc sản xuất và tiêu thụ năng lượng"
+      ]
+     ],
+     [
+      [
+       "push for a greener future"
+      ],
+      [],
+      [
+       "thúc đẩy một tương lai thân thiện với môi trường"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "palpable"
+      ],
+      [
+       "obvious, strongly felt"
+      ],
+      [
+       "a palpable effect"
+      ]
+     ],
+     [
+      [
+       "have sth at sb's disposal"
+      ],
+      [
+       "to have sth you can use"
+      ],
+      [
+       "conventional wisdom dictates that you should invest the funds you have at your disposal instead of letting it sit idly in the bank."
+      ]
+     ],
+     [
+      [
+       "imprudent"
+      ],
+      [
+       "not smart"
+      ],
+      [
+       "Không thông minh"
+      ]
+     ],
+     [
+      [
+       "(responsibility) rest with sb (v)"
+      ],
+      [
+       "somebody is responsible for sth"
+      ],
+      [
+       "financing college studies is something that traditionally rests with parents"
+      ]
+     ],
+     [
+      [
+       "divided"
+      ],
+      [
+       "disagreeing, debating"
+      ],
+      [
+       "More than ever we seem to be a divided nation."
+      ]
+     ],
+     [
+      [
+       "endeavor"
+      ],
+      [
+       "an attempt"
+      ],
+      [
+       "Hay trao cho anh' is an ambitious artistic endeavor of Son Tung MTP"
+      ]
+     ],
+     [
+      [
+       "massive undertaking"
+      ],
+      [
+       "something very difficult to do"
+      ],
+      [
+       "reversing global warming is a massive undertaking that requires the collaboration of governments, companies and ordinary citizens"
+      ]
+     ],
+     [
+      [
+       "plow back sth into sth"
+      ],
+      [],
+      [
+       "to invest money in a business to make it successful"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-3-nha": {
+  "id": "t2-3-nha",
+  "task": 2,
+  "n": 3,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 3 · Về nhà",
+  "prompt": [
+   "Some educationists think that the programme of international exchange visits can benefit all teenage school children. Do the disadvantages outweigh advantages?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Mặt xấu của những chương trình trao đổi học sinh",
+    "items": [
+     "Chi phí đắt đỏ khi tham gia chương trình sẽ ảnh hưởng xấu đến tài chính của gia đình học sinh",
+     "Gặp khó khăn trong việc sinh sống và học tập ở quốc gia khác"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao quan điểm mình support là đúng: Mặt tốt của những chương trình trao đổi học sinh",
+    "items": [
+     "Giúp học sinh trở nên trưởng thành hơn",
+     "Giúp học sinh mở mang tầm nhìn về văn hóa của quốc gia khác"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "the program of global exchange = the program of worldwide exchange = the program of exchange visits on a global scale ="
+      ],
+      [
+       "well-rounded (a) toàn diện",
+       "Ex: a well-rounded individual",
+       "culture shock (n) sốc văn hóa",
+       "language barriers (n) rào cản ngôn ngữ",
+       "homesickness (n) nhớ nhà",
+       "the ability to be fully independent",
+       "to acquire insights into something (v) có được hiểu biết về gì đó",
+       "to take a (heavy) toll on something (v) ảnh hưởng xấu đến gì đó"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-4-lop": {
+  "id": "t2-4-lop",
+  "task": 2,
+  "n": 4,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 4 · Trên lớp",
+  "prompt": [
+   "It is more important for schoolchildren to learn about local history than world history. To what extent do you agree or disagree?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao học sinh nên học lịch sử của nước nhà",
+    "items": [
+     "Điều này có thể instill a sense of patriotism in them",
+     "Nếu không học lịch sử nước nhà, học sinh sẽ xem nhẹ những hy sinh và cống hiến của cha ông, dẫn đến việc thờ ơ với national current affairs."
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao học sinh cũng nên học lịch sử của nước khác",
+    "items": [
+     "Việc này giúp học sinh có được một cái nhìn toàn diện hơn, hơn là chỉ nghĩ xấu nước khác.",
+     "Trong thời đại toàn cầu hóa, điều này giúp trẻ dễ dàng hiểu được và dễ dàng chấp nhận sự khác biệt của bạn bè quốc tế"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "Learn about local history"
+      ],
+      [
+       "Tìm hiểu về lịch sử địa phương"
+      ]
+     ],
+     [
+      [
+       "- Learn history of their own country"
+      ]
+     ],
+     [
+      [
+       "- Learn exclusively about national history"
+      ]
+     ],
+     [
+      [
+       "- Learn more about historic events that took place in sb's community"
+      ]
+     ],
+     [
+      [
+       "Learn world history"
+      ],
+      [
+       "Tìm hiểu lịch sử thế giới"
+      ]
+     ],
+     [
+      [
+       "- Learn history of other societies in the world"
+      ],
+      [
+       "Tìm hiểu lịch sử các xã hội khác trên thế giới"
+      ]
+     ],
+     [
+      [
+       "- Acquire insights into events that took place in other parts of the world"
+      ],
+      [
+       "Có nhiều hiểu biết sâu sắc hơn..."
+      ]
+     ],
+     [
+      [
+       "History education"
+      ],
+      []
+     ],
+     [
+      [
+       "Be aware of sb's roots"
+      ],
+      [
+       "Nhận thức về cội nguồn của ai đó"
+      ]
+     ],
+     [
+      [
+       "a sense of patriotism"
+      ],
+      [
+       "Tinh thần yêu nước"
+      ]
+     ],
+     [
+      [
+       "an appreciation for their national culture and heritages"
+      ],
+      []
+     ],
+     [
+      [
+       "respect their own traditions"
+      ],
+      []
+     ],
+     [
+      [
+       "national current affairs"
+      ],
+      [
+       "Các vấn đề hiện nay của đất nước"
+      ]
+     ],
+     [
+      [
+       "traditional customs and indigenous practices"
+      ],
+      [
+       "Phong tục tập quán"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "foster"
+      ],
+      [
+       "to encourage the development or growth of ideas or feelings"
+      ],
+      [
+       "I'm trying to foster an interest in classical music in my children"
+      ]
+     ],
+     [
+      [
+       "indifference"
+      ],
+      [
+       "lack of interest in someone or something:"
+      ],
+      [
+       "Many native speakers of a language show indifference to/towards grammatical points."
+      ]
+     ],
+     [
+      [
+       "testament"
+      ],
+      [
+       "proof"
+      ],
+      [
+       "This is a testament to the necessity of teaching school children local history."
+      ]
+     ],
+     [
+      [
+       "in the absence of"
+      ],
+      [
+       "without"
+      ],
+      [
+       "In the absence of knowledge of local history, the young may not respect their own traditions."
+      ]
+     ],
+     [
+      [
+       "a broader perspective on sth"
+      ],
+      [],
+      [
+       "Acquiring insights into events that took place in other parts of the world can give younger generations a broader perspective on international affairs"
+      ]
+     ],
+     [
+      [
+       "biased"
+      ],
+      [
+       "Thiên vị"
+      ],
+      [
+       "Learning exclusively about national history could cause students to be biased and harbor hostile feelings about foreign people."
+      ]
+     ],
+     [
+      [
+       "Hostile"
+      ],
+      [
+       "unfriendly and not liking something:"
+      ]
+     ],
+     [
+      [
+       "Harbor hostile feelings about sth"
+      ],
+      [
+       "think about sth/ sb in an unfriendly way"
+      ]
+     ],
+     [
+      [
+       "locality"
+      ],
+      [
+       "a particular area:"
+      ],
+      [
+       "Many people are opting to live in the city rather than in rural localities."
+      ]
+     ],
+     [
+      [
+       "in parallel with"
+      ],
+      [],
+      [
+       "Learning about world history can greatly benefit children in parallel with local history."
+      ]
+     ],
+     [
+      [
+       "to be of more importance to"
+      ],
+      [],
+      [
+       "Teaching local history is of more importance to schoolchildren."
+      ]
+     ],
+     [
+      [
+       "exemplify"
+      ],
+      [
+       "to be or give a typical example of something:"
+      ],
+      [
+       "This painting perfectly exemplifies the naturalistic style which was so popular at the time."
+      ]
+     ],
+     [
+      [
+       "holistic"
+      ],
+      [
+       "toàn diện"
+      ],
+      [
+       "a holistic perspective of what happened in the past."
+      ]
+     ],
+     [
+      [
+       "grasp"
+      ],
+      [
+       "understanding"
+      ],
+      [
+       "He has a good grasp of the issues."
+      ]
+     ],
+     [
+      [
+       "mislead sb into doing sth"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "derive sth from sth"
+      ],
+      [
+       "to get something from something else:"
+      ],
+      [
+       "She derives great pleasure/satisfaction from playing the violin."
+      ]
+     ],
+     [
+      [
+       "well-rounded"
+      ],
+      [
+       "having or providing experience and knowledge in a number of different areas"
+      ],
+      [
+       "Some experts say that home-schooled children may not receive a well-rounded education"
+      ]
+     ],
+     [
+      [
+       "sadly lacking"
+      ],
+      [
+       "do not have enough of something you need"
+      ],
+      []
+     ],
+     [
+      [
+       "superficial"
+      ],
+      [
+       "not complete and involving only the most obvious things"
+      ],
+      [
+       "I thought that article was written at a very superficial level."
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-4-nha": {
+  "id": "t2-4-nha",
+  "task": 2,
+  "n": 4,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 4 · Về nhà",
+  "prompt": [
+   "Differences between countries become less evident each year. Nowadays, all over the world people share the same advertising, brands, eating habits and TV channels. Do the advantages outweigh the disadvantages of these fashions?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Những tác động xấu mà hiện tượng này mang lại",
+    "items": [
+     "Ảnh hưởng xấu đến bản sắc văn hóa tại địa phương",
+     "Sự thay thế của thức ăn nhanh ở phương Tây gây tác hại xấu đến sức khỏe người dân"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao quan điểm mình support là đúng: Tác động tích cực của xu thế này",
+    "items": [
+     "Các dân tộc trên thế giới sẽ có cơ hội được hiểu nhau hơn",
+     "Xu hướng này cũng giúp chính phủ giải quyết xung đột dễ dàng hơn"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Necessary Vocabulary",
+    "rows": [
+     [
+      [
+       "Topic vocabulary"
+      ],
+      [
+       "General vocabulary"
+      ]
+     ],
+     [
+      [
+       "national values",
+       "the globalization process = the process of making cultural and social differences among nations become fainter = process of making cultural and social differences among nations become fainter"
+      ],
+      [
+       "to put something in jeopardy (v) to endanger something",
+       "obsolete (a) lạc hậu",
+       "the demise of something (n) sự biến mất của điều gì đó",
+       "to settle current disputes (v) giải quyết mâu thuẫn",
+       "erase hostility (v) xóa bỏ sự thù địch",
+       "prosperity (n) sự thịnh vượng"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-5-lop": {
+  "id": "t2-5-lop",
+  "task": 2,
+  "n": 5,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 5 · Trên lớp",
+  "prompt": [
+   "Some people believe what children watch on TV influences their behavior. Some say it is the amount of time watching television that influences their behavior. Discuss both views and give your opinion.",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao view 1 đúng",
+    "items": [
+     "Dành nhiều thời gian xem phim khiến trẻ lười vận động",
+     "Điều này cũng ngăn cản trẻ phát triển social skills"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao view 2 đúng",
+    "items": [
+     "Trẻ thường hay bắt chước những gì mình nghe, xem trên TV",
+     "Nội dung phim ảnh (bạo lực, khiêu dâm,...) có thể ảnh hưởng đến tư tưởng của trẻ"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "behavioral development"
+      ],
+      [
+       "Sự phát triển hành vi"
+      ]
+     ],
+     [
+      [
+       "how children think and act"
+      ],
+      [
+       "cách trẻ em suy nghĩ và hành động"
+      ]
+     ],
+     [
+      [
+       "the way children talk and behave towards others"
+      ],
+      [
+       "cách trẻ em nói chuyện và cư xử với người khác"
+      ]
+     ],
+     [
+      [
+       "moral code"
+      ],
+      [
+       "quy tắc đạo đức"
+      ]
+     ],
+     [
+      [
+       "belief system"
+      ],
+      [
+       "hệ tư tưởng"
+      ]
+     ],
+     [
+      [
+       "attention-grabbing"
+      ],
+      [
+       "giật gân, thu hút sự chú ý"
+      ]
+     ],
+     [
+      [
+       "parrot"
+      ],
+      [
+       "nhại lại"
+      ]
+     ],
+     [
+      [
+       "mimic"
+      ],
+      [
+       "bắt chước"
+      ]
+     ],
+     [
+      [
+       "imitate"
+      ],
+      [
+       "bắt chước"
+      ]
+     ],
+     [
+      [
+       "catchphrases"
+      ],
+      [
+       "những câu nói thông dụng"
+      ]
+     ],
+     [
+      [
+       "jungle"
+      ],
+      [
+       "nhạc điệu (quảng cáo)"
+      ]
+     ],
+     [
+      [
+       "display of violence"
+      ],
+      []
+     ],
+     [
+      [
+       "nudity"
+      ],
+      [
+       "sự khỏa thân/ hình khỏa thân"
+      ]
+     ],
+     [
+      [
+       "franchise"
+      ],
+      [
+       "chuỗi phim"
+      ]
+     ],
+     [
+      [
+       "ligh-hearted entertainment"
+      ],
+      [
+       "giải trí đơn thuần"
+      ]
+     ],
+     [
+      [
+       "- preteen",
+       "- young"
+      ],
+      [
+       "khán giả chưa đến tuổi thanh niên"
+      ]
+     ],
+     [
+      [
+       "screen time"
+      ],
+      [
+       "thời gian ngồi trước màn hình"
+      ]
+     ],
+     [
+      [
+       "physical activity level"
+      ],
+      [
+       "mức độ hoạt động thể chất"
+      ]
+     ],
+     [
+      [
+       "sedentary lifestyle"
+      ],
+      [
+       "lối sống ít vận động"
+      ]
+     ],
+     [
+      [
+       "reluctance to participate in physical activities"
+      ],
+      [
+       "Sự ngần ngại khi tham gia các hoạt động thể chất"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "graphic"
+      ],
+      [
+       "containing vivid pictures or details"
+      ],
+      []
+     ],
+     [
+      [
+       "facilitate"
+      ],
+      [
+       "to make something possible or easier"
+      ],
+      [
+       "The new ramp will facilitate the entry of wheelchairs."
+      ]
+     ],
+     [
+      [
+       "captivate"
+      ],
+      [
+       "to attract someone's attention"
+      ],
+      []
+     ],
+     [
+      [
+       "instigate"
+      ],
+      [
+       "to encourage a bad behavior"
+      ],
+      [
+       "Displays of violence could instigate aggressive behaviors, while nudity could incite premature interest in the opposite sex."
+      ]
+     ],
+     [
+      [
+       "incite"
+      ]
+     ],
+     [
+      [
+       "premature"
+      ],
+      [
+       "too soon"
+      ],
+      [
+       "The player's premature celebration ended in utter humiliation as the opposition made a comeback in the eleventh hour."
+      ]
+     ],
+     [
+      [
+       "impart to sb sth"
+      ],
+      [
+       "to communicate information to someone:"
+      ],
+      [
+       "The Power Ranger movie has successfully imparted to young audiences lessons about teamwork."
+      ]
+     ],
+     [
+      [
+       "exert"
+      ],
+      [
+       "to have an impact"
+      ],
+      [
+       "Various factors exert on young viewers."
+      ]
+     ],
+     [
+      [
+       "tenuous"
+      ],
+      [
+       "insignificant"
+      ],
+      [
+       "this effect is tenuous"
+      ]
+     ],
+     [
+      [
+       "altruism"
+      ],
+      [
+       "the quality of wanting to help other people"
+      ],
+      [
+       "She's not known for her altruism."
+      ]
+     ],
+     [
+      [
+       "triumph"
+      ],
+      [
+       "victory"
+      ],
+      [
+       "The signing of the agreement was a personal triumph for the prime minister."
+      ]
+     ],
+     [
+      [
+       "dictate"
+      ],
+      [
+       "to give orders, or tell someone exactly what they must do, with total authority"
+      ],
+      [
+       "The rules dictate that only running shoes must be worn on th"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-5-nha": {
+  "id": "t2-5-nha",
+  "task": 2,
+  "n": 5,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 5 · Về nhà",
+  "prompt": [
+   "Some people say that we do not need printed newspapers anymore. To what extent do you agree or disagree with this opinion?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Lý do vì sao quan điểm của đề bài đúng (Không cần báo giấy nữa)",
+    "items": [
+     "Đọc báo điện tử thuận tiện hơn rất nhiều",
+     "Báo điện tử thường miễn phí"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Lý do vì sao quan điểm mình support là đúng (Vì sao báo giấy sẽ không biến mất)",
+    "items": [
+     "Đọc báo qua màn hình điện thoại có thể gây ảnh hưởng xấu đến sức khỏe",
+     "Sự mất đi của báo in có thể gây tác động xấu đến các lĩnh vực sản xuất liên quan"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "printed"
+      ],
+      [
+       "newspapers"
+      ],
+      [
+       "Báo in"
+      ]
+     ],
+     [
+      [
+       "materials"
+      ]
+     ],
+     [
+      [
+       "conventional"
+      ],
+      [
+       "newspapers"
+      ],
+      [
+       "Báo truyền thống"
+      ]
+     ],
+     [
+      [
+       "traditional"
+      ]
+     ],
+     [
+      [
+       "paper"
+      ],
+      [
+       "publications"
+      ],
+      [
+       "Báo giấy"
+      ]
+     ],
+     [
+      [
+       "printed"
+      ]
+     ],
+     [
+      [
+       "paper news"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "reading news on paper"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "online information channels"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "digital"
+      ],
+      [
+       "- newspapers",
+       "- news"
+      ],
+      [
+       "Báo online"
+      ]
+     ],
+     [
+      [
+       "online"
+      ]
+     ],
+     [
+      [
+       "internet-based"
+      ]
+     ],
+     [
+      [
+       "e-paper"
+      ],
+      [],
+      [
+       "Báo online"
+      ]
+     ],
+     [
+      [
+       "reading news online"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "newsstands"
+      ],
+      [],
+      [
+       "Quầy báo"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "proliferation"
+      ],
+      [
+       "/prəˌlɪf.əˈreɪ.ʃən/"
+      ],
+      [
+       "rapid increase in numbers"
+      ],
+      [
+       "The past two years have seen the proliferation of TV channels."
+      ]
+     ],
+     [
+      [
+       "To be on the wane"
+      ],
+      [
+       "/weɪn/"
+      ],
+      [
+       "to become weaker in strength or influence"
+      ],
+      [
+       "There are signs that support for the group are on the wane."
+      ]
+     ],
+     [
+      [
+       "superior"
+      ],
+      [
+       "/səˈpɪr.i.ɚ/"
+      ],
+      [
+       "better than average or better than other people or things of the same type"
+      ],
+      [
+       "This cheese is vastly superior to the other."
+      ]
+     ],
+     [
+      [
+       "internet-connected"
+      ],
+      [],
+      [],
+      [
+       "There are countless varieties of internet-connected toys on the market."
+      ]
+     ],
+     [
+      [
+       "dispense with"
+      ],
+      [
+       "/dɪˈspens/"
+      ],
+      [
+       "to get rid or stop using something or someone that you do not need"
+      ],
+      [
+       "They've had to dispense with a lot of luxuries since Mike lost his job."
+      ]
+     ],
+     [
+      [
+       "gravitate towards sth"
+      ],
+      [
+       "/ˈɡræv·ɪˌteɪt/"
+      ],
+      [
+       "to be attracted by something"
+      ],
+      [
+       "Numerous people now gravitate towards a vegan diet to stay healthy."
+      ]
+     ],
+     [
+      [
+       "in (the) light of"
+      ],
+      [],
+      [
+       "because of"
+      ],
+      [
+       "In light of the proliferation of online information channels, conventional newspapers have been on the wane"
+      ]
+     ],
+     [
+      [
+       "justification"
+      ],
+      [
+       "/ˌdʒʌs.tə.fəˈkeɪ.ʃən/"
+      ],
+      [
+       "a good reason or explanation for something:"
+      ],
+      [
+       "There is no justification for treating people so badly"
+      ]
+     ],
+     [
+      [
+       "That also explains"
+      ],
+      [],
+      [],
+      []
+     ],
+     [
+      [
+       "The declining demand for sth"
+      ],
+      [
+       "/dɪˈklaɪn/ /dɪˈmænd/"
+      ],
+      [],
+      [
+       "- The declining demand for printed newspapers may force publishers into bankruptcy and logging firms to downsize, which could trigger mass unemployment in worst-case scenarios."
+      ]
+     ],
+     [
+      [
+       "downsize"
+      ],
+      [
+       "/ˈdaʊn.saɪz/"
+      ],
+      []
+     ],
+     [
+      [
+       "bankruptcy"
+      ],
+      [
+       "/ˈbæŋ.krəpt.si/"
+      ],
+      []
+     ],
+     [
+      [
+       "mass unemployment"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "far-reaching"
+      ],
+      [],
+      [
+       "likely to influence many people or things"
+      ],
+      [
+       "International tourism has had far-reaching effects on the local culture."
+      ]
+     ],
+     [
+      [
+       "have an important role to play"
+      ],
+      [],
+      [
+       "play an important role"
+      ],
+      []
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-6-lop": {
+  "id": "t2-6-lop",
+  "task": 2,
+  "n": 6,
+  "loai": "lop",
+  "type": "",
+  "title": "Task 2 · Đề 6 · Trên lớp",
+  "prompt": [
+   "The Internet has informed the way information is shared and consumed, but it has also created problems that did not exist before. What are the most serious problems associated with the Internet? What are the best ways to solve them?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Nêu những vấn đề được gây ra bởi Internet",
+    "items": [
+     "Vấn đề 1: nhiều cá nhân dùng internet để lan truyền thông tin sai lệch"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Nêu những giải pháp cần được thực hiện để giải quyết những vấn đề được đề cập",
+    "items": [
+     "Ảnh hưởng xấu: have an adverse bearing on children’s character development",
+     "Hậu quả trong dài hạn: tiền đề gây ra sự nổi loạn khi trẻ lớn lên (phá phách, trộm cắp, phạm tội,...)"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Vocabulary",
+    "rows": [],
+    "items": [
+     "1. spread inaccurate information about politics: lan truyền các thông tin không chính xác về các vấn đề chính trị",
+     "2. social networking sites: các trang mạng xã hội (như là Facebook, Instagram…)",
+     "3. share reactionary documents and distorted information: chia sẻ những tài liệu phản động và thông tin xuyên tạc",
+     "4. contain pornographic images and sensitive content: chứa những hình ảnh khiêu dâm và nội dung nhạy cảm",
+     "5. trade in human organs or deadly weapons: buôn bán nội tạng hoặc vũ khí chết người",
+     "6. think negatively and behave aggressively: suy nghĩ tiêu cực và cư xử 1 cách hung dữ",
+     "7. share misinformation: chia sẻ thông tin sai lệch",
+     "8. impose prison sentences: áp dụng phạt tù",
+     "9. State secrets: bí mật nhà nước",
+     "10. reactionary information/documents: thông tin/tài liệu phản động",
+     "11. pose serious threats to the national security of a nation: đe dọa nghiêm trọng đến an ninh của 1 đất nước",
+     "12. pass a law of internet use: thông qua luật sử dụng internet",
+     "13. internet users=people who use/access the internet: những người sử dụng internet",
+     "14. concentrate on sb’s learning: tập trung vào việc học",
+     "15. browse banned webs: truy cập những trang web cấm",
+     "16. impose heavy fines: áp dụng phạt nặng hành chính",
+     "17. introduce stringent regulations: đưa ra những quy định nghiêm ngặt"
+    ]
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ },
+ "t2-6-nha": {
+  "id": "t2-6-nha",
+  "task": 2,
+  "n": 6,
+  "loai": "nha",
+  "type": "",
+  "title": "Task 2 · Đề 6 · Về nhà",
+  "prompt": [
+   "Parents often give children everything they ask for and let them do what they like.",
+   "Is it good for children? What are the consequences when they grow up?",
+   "Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  ],
+  "images": [],
+  "outline": [
+   {
+    "head": "Introduction",
+    "desc": "",
+    "items": [
+     "Paraphrase the keywords of the topic",
+     "Answer the question of the task"
+    ]
+   },
+   {
+    "head": "Body 1",
+    "desc": "Ảnh hưởng xấu của việc chiều chuộng con cái và hậu quả của việc này khi trẻ em lớn lên",
+    "items": [
+     "Ảnh hưởng xấu: làm trẻ nhỏ quá phụ thuộc vào bố mẹ và người khác",
+     "Hậu quả trong dài hạn: thiếu các tố chất cần thiết như kiên trì, nỗ lực,... để reach their goals"
+    ]
+   },
+   {
+    "head": "Body 2",
+    "desc": "Ảnh hưởng xấu của việc cho con cái tự do và hậu quả của việc này khi trẻ em lớn lên",
+    "items": [
+     "Ảnh hưởng xấu: have an adverse bearing on children’s character development",
+     "Hậu quả trong dài hạn: tiền đề gây ra sự nổi loạn khi trẻ lớn lên (phá phách, trộm cắp, phạm tội,...)"
+    ]
+   },
+   {
+    "head": "Conclusion",
+    "desc": "",
+    "items": [
+     "Paraphrase the second sentence of the introduction part."
+    ]
+   }
+  ],
+  "vocab": [
+   {
+    "title": "Topic Vocabulary",
+    "rows": [
+     [
+      [
+       "adulthood"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "rebellious adolescence"
+      ],
+      [
+       "/rɪˈbel.i.əs/ /ˌæd.əˈles.əns/"
+      ],
+      [
+       "thời thiếu niên nổi loạn"
+      ]
+     ],
+     [
+      [
+       "troubled adulthood"
+      ],
+      [],
+      [
+       "tuổi trưởng thành gặp khó khăn"
+      ]
+     ],
+     [
+      [
+       "over-indulgence (n)"
+      ],
+      [
+       "/ɪnˈdʌl.dʒəns/"
+      ],
+      [
+       "nuông chiều quá nhiều"
+      ]
+     ],
+     [
+      [
+       "to overindulge"
+      ],
+      [
+       "/ɪnˈdʌldʒ/"
+      ],
+      []
+     ],
+     [
+      [
+       "to pamper"
+      ],
+      [
+       "/ˈpæm.pɚ/"
+      ],
+      [
+       "to give someone special treatment, making that person as comfortable as possible and giving them whatever they want:"
+      ]
+     ],
+     [
+      [
+       "child-rearing practice"
+      ],
+      [],
+      [
+       "Cách nuôi dạy trẻ"
+      ]
+     ],
+     [
+      [
+       "accommodate children's every demand"
+      ],
+      [
+       "/əˈkɑː.mə.deɪt/"
+      ],
+      [
+       "đáp ứng mọi nhu cầu của trẻ em"
+      ]
+     ],
+     [
+      [
+       "fulfill all of their request"
+      ],
+      [],
+      [
+       "thực hiện tất cả các yêu cầu của chúng"
+      ]
+     ],
+     [
+      [
+       "grant every wish"
+      ],
+      [],
+      [
+       "ban cho mọi điều ước"
+      ]
+     ],
+     [
+      [
+       "parents' negligence"
+      ],
+      [
+       "/ˈneɡ.lə.dʒəns/"
+      ],
+      [
+       "sự chểnh mảng của phụ huynh"
+      ]
+     ],
+     [
+      [
+       "an unsupervised childhood"
+      ],
+      [],
+      [
+       "Tuổi thơ không được giám sát"
+      ]
+     ],
+     [
+      [
+       "personal development"
+      ],
+      [],
+      [
+       "Sự phát triển cá nhân"
+      ]
+     ],
+     [
+      [
+       "work towards one's own goals"
+      ],
+      [
+       "/tə'wɔ:d/"
+      ],
+      [
+       "làm việc hướng tới mục tiêu của chính mình"
+      ]
+     ],
+     [
+      [
+       "inability to be fully independent"
+      ],
+      [],
+      [
+       "không có khả năng độc lập hoàn toàn"
+      ]
+     ],
+     [
+      [
+       "personal qualities"
+      ],
+      [
+       "character traits"
+      ],
+      []
+     ],
+     [
+      [
+       "personal freedom"
+      ],
+      [],
+      [
+       "Sự tự do cá nhân"
+      ]
+     ],
+     [
+      [
+       "to be overly reliant on"
+      ],
+      [
+       "/rɪˈlaɪ.əns/"
+      ],
+      [
+       "quá phụ thuộc vào"
+      ]
+     ],
+     [
+      [
+       "pester for things"
+      ],
+      [
+       "/ˈpes.tɚ/"
+      ],
+      [
+       "vòi vĩnh"
+      ]
+     ]
+    ],
+    "items": []
+   },
+   {
+    "title": "General Vocabulary",
+    "rows": [
+     [
+      [
+       "continue into"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "inadvertently"
+      ],
+      [
+       "by accident"
+      ],
+      []
+     ],
+     [
+      [
+       "facets"
+      ],
+      [
+       "aspect"
+      ],
+      [
+       "Climate change is a multi-faceted issue that warrants a combination of measures rather than any single solution"
+      ]
+     ],
+     [
+      [
+       "adopt sth"
+      ],
+      [
+       "to begin using something or doing something"
+      ],
+      [
+       "It is high time that the government adopted the international financial reporting standards to make doing business with foreign firms easier."
+      ]
+     ],
+     [
+      [
+       "norm"
+      ],
+      [
+       "something normal"
+      ],
+      []
+     ],
+     [
+      [
+       "profanities"
+      ],
+      [
+       "Lời nói tục, chửi thề"
+      ],
+      []
+     ],
+     [
+      [
+       "commit illegal acts"
+      ],
+      [],
+      []
+     ],
+     [
+      [
+       "incite"
+      ],
+      [
+       "to encourage bad behaviors"
+      ],
+      [
+       "The heightening tension between the two countries have incited offensive posts on social media."
+      ]
+     ],
+     [
+      [
+       "instigate"
+      ],
+      [
+       "to encourage a bad behavior"
+      ],
+      [
+       "Delinquent students could instigate rebellion among their classmates."
+      ]
+     ],
+     [
+      [
+       "testament"
+      ],
+      [
+       "proof"
+      ],
+      [
+       "The detail of her wildlife paintings is (a) testament to (= proof of) her powers of observation"
+      ]
+     ],
+     [
+      [
+       "vulnerable"
+      ],
+      [
+       "able to be easily physically, emotionally, or mentally hurt, influenced, or attacked:"
+      ],
+      [
+       "Young children are vulnerable to toxic influences from bad friends or their media consumption."
+      ]
+     ],
+     [
+      [
+       "rebel"
+      ],
+      [
+       "rebel"
+      ],
+      [
+       "many criminals began rebelling and committing illegal acts at an early stage of their lives as a result of their parents’ negligence"
+      ]
+     ]
+    ],
+    "items": []
+   }
+  ],
+  "vocabImages": [],
+  "min": 250,
+  "minutes": 40
+ }
+}
